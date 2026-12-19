@@ -6,7 +6,7 @@
 Clean a messy dataset by handling missing values, invalid entries, data types and inconsistencies, so it is ready for analysis.
 
 ## Dataset
-[Cafe Sales - Dirty Data for Cleaning Training](https://www.kaggle.com/datasets/ahmedmohamed2003/cafe-sales-dirty-data-for-cleaning-training)) by Ahmed Mohamed (Kaggle)
+[Cafe Sales - Dirty Data for Cleaning Training](https://www.kaggle.com/datasets/ahmedmohamed2003/cafe-sales-dirty-data-for-cleaning-training) by Ahmed Mohamed (Kaggle)
 - 10,000 rows, 8 columns of cafe sales transactions
 - Contains missing values, "ERROR" and "UNKNOWN" entries and wrong data types
 
