@@ -27,7 +27,7 @@ Clean a messy dataset by handling missing values, invalid entries, data types an
 - Cleaned: 9,974 rows, 10 columns
 
 ## Files
-- `DataAnalytics-L1-CleaningData.ipynb`: Colab notebook with notes after each output
+- `DataAnalytics_L1_CleaningData.ipynb`: Colab notebook with notes after each output
 - `dirty_cafe_sales.csv`: original dataset
 - `cleaned_cafe_sales.csv`: cleaned dataset
 
